@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Homem de Ferro — Landing Page</title>
+  <meta name="description" content="Landing page temática do filme Homem de Ferro (Iron Man). Sinopse, armaduras, linha do tempo, trailer e perguntas frequentes." />
+  <meta name="theme-color" content="#d32f2f" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="topo">
+    <a class="brand" href="#topo" aria-label="Voltar ao topo">
+      <span class="brand-mark" aria-hidden="true">⨁</span>
+      <span class="brand-text">Homem de Ferro</span>
+    </a>
+    <nav class="nav">
+      <a href="#sinopse">Sinopse</a>
+      <a href="#armaduras">Armaduras</a>
+      <a href="#linha-do-tempo">Linha do tempo</a>
+      <a href="#trailer">Trailer</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Seção principal com destaque">
+      <div class="hero-copy">
+        <h1>“Eu sou o <span>Homem de Ferro</span>.”</h1>
+        <p>Gênio. Bilionário. Filantropo. Após escapar de um cativeiro, Tony Stark cria uma armadura que redefine o que é ser um herói.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#trailer">Assistir trailer</a>
+          <a class="btn ghost" href="#armaduras">Ver armaduras</a>
+        </div>
+      </div>
+      <div class="reactor" aria-hidden="true">
+        <svg viewBox="0 0 200 200" role="img" aria-label="Reator Arc">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#A9F6FF" stop-opacity="1" />
+              <stop offset="60%" stop-color="#39D5FF" stop-opacity="0.9" />
+              <stop offset="100%" stop-color="#00BCD4" stop-opacity="0.0" />
+            </radialGradient>
+          </defs>
+          <circle cx="100" cy="100" r="95" fill="none" stroke="#00E5FF" stroke-width="2"/>
+          <circle cx="100" cy="100" r="70" fill="url(#glow)"/>
+          <g transform="translate(100,100)">
+            <rect transform="rotate(0) translate(0,-70)" x="-3" y="-12" width="6" height="24" fill="#00E5FF" opacity="0.7" />
+            <rect transform="rotate(30) translate(0,-70)" x="-3" y="-12" width="6" height="24" fill="#00E5FF" opacity="0.7" />
+            <rect transform="rotate(60) translate(0,-70)" x="-3" y="-12" width="6" height="24" fill="#00E5FF" opacity="0.7" />
+            <rect transform="rotate(90) translate(0,-70)" x="-3" y="-12" width="6" height="24" fill="#00E5FF" opacity="0.7" />
+            <rect transform="rotate(120) translate(0,-70)" x="-3" y="-12" width="6" height="24" fill="#00E5FF" opacity="0.7" />
+            <rect transform="rotate(150) translate(0,-70)" x="-3" y="-12" width="6" height="24" fill="#00E5FF" opacity="0.7" />
+            <rect transform="rotate(180) translate(0,-70)" x="-3" y="-12" width="6" height="24" fill="#00E5FF" opacity="0.7" />
+            <rect transform="rotate(210) translate(0,-70)" x="-3" y="-12" width="6" height="24" fill="#00E5FF" opacity="0.7" />
+            <rect transform="rotate(240) translate(0,-70)" x="-3" y="-12" width="6" height="24" fill="#00E5FF" opacity="0.7" />
+            <rect transform="rotate(270) translate(0,-70)" x="-3" y="-12" width="6" height="24" fill="#00E5FF" opacity="0.7" />
+            <rect transform="rotate(300) translate(0,-70)" x="-3" y="-12" width="6" height="24" fill="#00E5FF" opacity="0.7" />
+            <rect transform="rotate(330) translate(0,-70)" x="-3" y="-12" width="6" height="24" fill="#00E5FF" opacity="0.7" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section id="sinopse" class="section">
+      <header class="section-header">
+        <h2>Sinopse</h2>
+      </header>
+      <p class="lead">
+        Tony Stark, um inventor brilhante e CEO da Stark Industries, é sequestrado e forçado a construir uma arma devastadora. Em vez disso, ele projeta uma armadura de alta tecnologia para fugir. De volta ao mundo, Tony assume a responsabilidade por seu legado e aprimora o traje para combater ameaças, tornando-se o Homem de Ferro.
+      </p>
+      <ul class="stats" aria-label="Informações rápidas">
+        <li><strong>Diretor:</strong> Jon Favreau</li>
+        <li><strong>Elenco:</strong> Robert Downey Jr., Gwyneth Paltrow, Terrence Howard, Jeff Bridges</li>
+        <li><strong>Lançamento:</strong> 2008</li>
+        <li><strong>Universo:</strong> Marvel Cinematic Universe</li>
+      </ul>
+    </section>
+
+    <section id="armaduras" class="section">
+      <header class="section-header">
+        <h2>Armaduras Icônicas</h2>
+        <p>Da Mark I à armadura de combate total — cada versão é um salto de engenharia.</p>
+      </header>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Mark I</h3>
+          <p>Construída no cativeiro. Rústica, mas histórica: o primeiro passo.</p>
+          <span class="tag">Proto</span>
+        </article>
+        <article class="card">
+          <h3>Mark II</h3>
+          <p>Voo estabilizado, testes de altitude e o começo do icônico visual metálico.</p>
+          <span class="tag">Teste</span>
+        </article>
+        <article class="card">
+          <h3>Mark III</h3>
+          <p>Primeira armadura de combate completa com a paleta vermelho &amp; dourado.</p>
+          <span class="tag">Clássica</span>
+        </article>
+        <article class="card">
+          <h3>Mark V</h3>
+          <p>“Maleta” portátil — mobilidade máxima para emergências.</p>
+          <span class="tag">Portátil</span>
+        </article>
+        <article class="card">
+          <h3>Mark XLVI</h3>
+          <p>Integração avançada, HUD refinado e potência de outro nível.</p>
+          <span class="tag">Avançada</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="linha-do-tempo" class="section">
+      <header class="section-header">
+        <h2>Linha do tempo</h2>
+        <p>Momentos-chave da jornada do herói.</p>
+      </header>
+      <ol class="timeline" aria-label="Linha do tempo horizontal">
+        <li><time datetime="2008-05">2008</time><span>Nasce o herói — Mark I</span></li>
+        <li><time datetime="2010-05">2010</time><span>Upgrade total — Mark V</span></li>
+        <li><time datetime="2012-05">2012</time><span>Iniciativa Vingadores</span></li>
+        <li><time datetime="2013-05">2013</time><span>Extremis e trauma</span></li>
+        <li><time datetime="2016-05">2016</time><span>Conflito civil</span></li>
+        <li><time datetime="2019-04">2019</time><span>O estalo e o sacrifício</span></li>
+      </ol>
+    </section>
+  
+    <section id="trailer" class="section section-trailer">
+      <header class="section-header">
+        <h2>Trailer</h2>
+      </header>
+      <div class="video-wrapper">
+        <iframe title="Trailer Homem de Ferro" width="560" height="315" src="https://www.youtube.com/embed/8hYlB38asDY" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+      <p class="disclaimer">Este site é um projeto estudantil, sem fins comerciais. Todos os direitos das marcas e personagens pertencem aos seus respectivos detentores.</p>
+    </section>
+  </main>
+
+  <!-- FAQ + rodapé no mesmo estilo do exemplo -->
+  <section id="faq" class="section section-faq">
+    <h2 class="faq-title">PERGUNTAS FREQUENTES</h2>
+
+    <div class="accordion" role="list">
+      <button class="acc-item" aria-expanded="false">
+        <span>Quem é o Homem de Ferro?</span>
+        <span class="acc-icon" aria-hidden="true">+</span>
+      </button>
+      <div class="acc-panel" role="region">
+        <p>Tony Stark é um inventor genial e bilionário que cria uma armadura de alta tecnologia para escapar do cativeiro e, depois, proteger o mundo.</p>
+      </div>
+
+      <button class="acc-item" aria-expanded="false">
+        <span>Quais são seus principais poderes?</span>
+        <span class="acc-icon" aria-hidden="true">+</span>
+      </button>
+      <div class="acc-panel" role="region">
+        <p>As armaduras garantem força sobre-humana, voo, durabilidade e armas energéticas. O maior poder de Stark é a inteligência e a engenharia.</p>
+      </div>
+
+      <button class="acc-item" aria-expanded="false">
+        <span>O que é o Reator Arc?</span>
+        <span class="acc-icon" aria-hidden="true">+</span>
+      </button>
+      <div class="acc-panel" role="region">
+        <p>É a fonte de energia limpa criada por Stark para alimentar as armaduras — e que manteve seu coração funcionando por anos.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer faq-footer">
+    <img src="https://static.thenounproject.com/png/32318-200.png" alt="Ícone do Homem de Ferro" class="footer-logo" />
+    <ul class="footer-links">
+      <li><a href="#">Termos e Condições de Uso</a></li>
+      <li><a href="#">Política de Privacidade</a></li>
+      <li><a href="#">Ajuda</a></li>
+    </ul>
+    <p>© 2025 WebSites RM. Todos os direitos reservados.</p>
+    <p>Homem de Ferro e todos os personagens, nomes e elementos relacionados são marcas registradas da Marvel.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
